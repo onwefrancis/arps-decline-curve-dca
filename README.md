@@ -5,6 +5,7 @@ well production data — exponential, hyperbolic and harmonic Arps decline — f
 Engineering workflows.
 
 **Author:** Onwe Francis Chiemerie, B.Eng. (GMNSE, P-COREN) · Lagos, Nigeria
+**Petroleum Engineering Portfolio:** [onwe-petroleum-engineering.pages.dev](https://onwe-petroleum-engineering.pages.dev/)
 **Stack:** React + TypeScript + Vite, optional Supabase persistence · Deploy target: Vercel
 
 > COREN naming: the author is credited without any "Engr." prefix, per COREN naming compliance.
